@@ -1,0 +1,4796 @@
+{
+  "nodes": [
+    {
+      "id": "source:App Store",
+      "type": "source",
+      "name": "App Store",
+      "count": 98
+    },
+    {
+      "id": "review:1",
+      "type": "review",
+      "name": "Very good app",
+      "text": "Very good app",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "keyword:app",
+      "type": "keyword",
+      "name": "app"
+    },
+    {
+      "id": "keyword:good",
+      "type": "keyword",
+      "name": "good"
+    },
+    {
+      "id": "keyword:very",
+      "type": "keyword",
+      "name": "very"
+    },
+    {
+      "id": "review:2",
+      "type": "review",
+      "name": "asks me to write a review every time i open the app",
+      "text": "asks me to write a review every time i open the app",
+      "source": "App Store",
+      "rating": 1
+    },
+    {
+      "id": "keyword:asks",
+      "type": "keyword",
+      "name": "asks"
+    },
+    {
+      "id": "keyword:every",
+      "type": "keyword",
+      "name": "every"
+    },
+    {
+      "id": "keyword:open",
+      "type": "keyword",
+      "name": "open"
+    },
+    {
+      "id": "keyword:review",
+      "type": "keyword",
+      "name": "review"
+    },
+    {
+      "id": "keyword:the",
+      "type": "keyword",
+      "name": "the"
+    },
+    {
+      "id": "keyword:time",
+      "type": "keyword",
+      "name": "time"
+    },
+    {
+      "id": "keyword:write",
+      "type": "keyword",
+      "name": "write"
+    },
+    {
+      "id": "review:3",
+      "type": "review",
+      "name": "best",
+      "text": "best",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "keyword:best",
+      "type": "keyword",
+      "name": "best"
+    },
+    {
+      "id": "review:4",
+      "type": "review",
+      "name": "Its worth it, trust me",
+      "text": "Its worth it, trust me",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "keyword:its",
+      "type": "keyword",
+      "name": "its"
+    },
+    {
+      "id": "keyword:trust",
+      "type": "keyword",
+      "name": "trust"
+    },
+    {
+      "id": "keyword:worth",
+      "type": "keyword",
+      "name": "worth"
+    },
+    {
+      "id": "review:5",
+      "type": "review",
+      "name": "Always have what songs I need and they are accurate no other music app can repla",
+      "text": "Always have what songs I need and they are accurate no other music app can replace you and Thankyou for always workering and never giving up❤️✌️👍😁",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "keyword:accurate",
+      "type": "keyword",
+      "name": "accurate"
+    },
+    {
+      "id": "keyword:always",
+      "type": "keyword",
+      "name": "always"
+    },
+    {
+      "id": "keyword:and",
+      "type": "keyword",
+      "name": "and"
+    },
+    {
+      "id": "keyword:are",
+      "type": "keyword",
+      "name": "are"
+    },
+    {
+      "id": "keyword:can",
+      "type": "keyword",
+      "name": "can"
+    },
+    {
+      "id": "keyword:for",
+      "type": "keyword",
+      "name": "for"
+    },
+    {
+      "id": "keyword:giving",
+      "type": "keyword",
+      "name": "giving"
+    },
+    {
+      "id": "review:6",
+      "type": "review",
+      "name": "Gucci",
+      "text": "Gucci",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "keyword:gucci",
+      "type": "keyword",
+      "name": "gucci"
+    },
+    {
+      "id": "review:7",
+      "type": "review",
+      "name": "I ❤️ music",
+      "text": "I ❤️ music",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "keyword:music",
+      "type": "keyword",
+      "name": "music"
+    },
+    {
+      "id": "review:8",
+      "type": "review",
+      "name": "Nice for when I’m in the shower Kiab",
+      "text": "Nice for when I’m in the shower Kiab",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "keyword:kiab",
+      "type": "keyword",
+      "name": "kiab"
+    },
+    {
+      "id": "keyword:nice",
+      "type": "keyword",
+      "name": "nice"
+    },
+    {
+      "id": "keyword:shower",
+      "type": "keyword",
+      "name": "shower"
+    },
+    {
+      "id": "keyword:when",
+      "type": "keyword",
+      "name": "when"
+    },
+    {
+      "id": "review:9",
+      "type": "review",
+      "name": "$$$$$",
+      "text": "$$$$$",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "review:10",
+      "type": "review",
+      "name": "I love Spotify a lot but the damn ads ruin it for me, I know there's a subscript",
+      "text": "I love Spotify a lot but the damn ads ruin it for me, I know there's a subscription and stuff but I'm not paying for no ads and stuff. Just make it free.",
+      "source": "App Store",
+      "rating": 4
+    },
+    {
+      "id": "keyword:ads",
+      "type": "keyword",
+      "name": "ads"
+    },
+    {
+      "id": "keyword:but",
+      "type": "keyword",
+      "name": "but"
+    },
+    {
+      "id": "keyword:damn",
+      "type": "keyword",
+      "name": "damn"
+    },
+    {
+      "id": "keyword:free",
+      "type": "keyword",
+      "name": "free"
+    },
+    {
+      "id": "keyword:i'm",
+      "type": "keyword",
+      "name": "i'm"
+    },
+    {
+      "id": "keyword:just",
+      "type": "keyword",
+      "name": "just"
+    },
+    {
+      "id": "review:11",
+      "type": "review",
+      "name": "Yall have great songs",
+      "text": "Yall have great songs",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "keyword:great",
+      "type": "keyword",
+      "name": "great"
+    },
+    {
+      "id": "keyword:have",
+      "type": "keyword",
+      "name": "have"
+    },
+    {
+      "id": "keyword:songs",
+      "type": "keyword",
+      "name": "songs"
+    },
+    {
+      "id": "keyword:yall",
+      "type": "keyword",
+      "name": "yall"
+    },
+    {
+      "id": "review:12",
+      "type": "review",
+      "name": "Spotify has all music,gives you the remastered albums and singles when you look ",
+      "text": "Spotify has all music,gives you the remastered albums and singles when you look at a person discography so you don’t get something old and if you need too you can just search it up. They have a radio or a mix or something in that realm for everything. You can search up a song you like then put radio after it and Spotify will give you it. There’s amazing podcast, you can speed them up or slow them down. They can go from 0.1-3.5 speed. They have a mode where you can see the music video for the songs you have. They also let you customize your playlist like you can make your own cover with like and image and some special font and things of that sort. You can download songs so you can listen to them anywhere. You can have tons of songs in the platform. They have special things you can press to see top videos or songs. They also have Spotify wrapped and its statistics for your listening. You can also see every one who made the song. Overall Spotify is the best and if you complain about adds, get over it every app has it and Spotify has videos too so it has more features than any other listening platform. That’s why Spotify is the G.O.A.T.",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "keyword:about",
+      "type": "keyword",
+      "name": "about"
+    },
+    {
+      "id": "keyword:adds",
+      "type": "keyword",
+      "name": "adds"
+    },
+    {
+      "id": "keyword:after",
+      "type": "keyword",
+      "name": "after"
+    },
+    {
+      "id": "keyword:albums",
+      "type": "keyword",
+      "name": "albums"
+    },
+    {
+      "id": "keyword:all",
+      "type": "keyword",
+      "name": "all"
+    },
+    {
+      "id": "keyword:also",
+      "type": "keyword",
+      "name": "also"
+    },
+    {
+      "id": "keyword:amazing",
+      "type": "keyword",
+      "name": "amazing"
+    },
+    {
+      "id": "review:13",
+      "type": "review",
+      "name": "Love u Spotify",
+      "text": "Love u Spotify",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "keyword:love",
+      "type": "keyword",
+      "name": "love"
+    },
+    {
+      "id": "keyword:spotify",
+      "type": "keyword",
+      "name": "spotify"
+    },
+    {
+      "id": "review:14",
+      "type": "review",
+      "name": "I want the artists that utilize this very large platform to actually get paid. I",
+      "text": "I want the artists that utilize this very large platform to actually get paid. I don’t want soulless AI filler beats",
+      "source": "App Store",
+      "rating": 2
+    },
+    {
+      "id": "keyword:actually",
+      "type": "keyword",
+      "name": "actually"
+    },
+    {
+      "id": "keyword:artists",
+      "type": "keyword",
+      "name": "artists"
+    },
+    {
+      "id": "keyword:beats",
+      "type": "keyword",
+      "name": "beats"
+    },
+    {
+      "id": "keyword:don",
+      "type": "keyword",
+      "name": "don"
+    },
+    {
+      "id": "keyword:filler",
+      "type": "keyword",
+      "name": "filler"
+    },
+    {
+      "id": "keyword:get",
+      "type": "keyword",
+      "name": "get"
+    },
+    {
+      "id": "keyword:large",
+      "type": "keyword",
+      "name": "large"
+    },
+    {
+      "id": "keyword:paid",
+      "type": "keyword",
+      "name": "paid"
+    },
+    {
+      "id": "review:15",
+      "type": "review",
+      "name": "This app is prolly my most fav I mean music cures everything like when I’m sad o",
+      "text": "This app is prolly my most fav I mean music cures everything like when I’m sad or happy or just anything in general I love Spotify",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "keyword:anything",
+      "type": "keyword",
+      "name": "anything"
+    },
+    {
+      "id": "keyword:cures",
+      "type": "keyword",
+      "name": "cures"
+    },
+    {
+      "id": "keyword:everything",
+      "type": "keyword",
+      "name": "everything"
+    },
+    {
+      "id": "keyword:fav",
+      "type": "keyword",
+      "name": "fav"
+    },
+    {
+      "id": "keyword:general",
+      "type": "keyword",
+      "name": "general"
+    },
+    {
+      "id": "keyword:happy",
+      "type": "keyword",
+      "name": "happy"
+    },
+    {
+      "id": "review:16",
+      "type": "review",
+      "name": "Y’all are like goaded and I think it would be nicer if you add more to accounts ",
+      "text": "Y’all are like goaded and I think it would be nicer if you add more to accounts and it’s not noted as a podcast and yeah",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "keyword:accounts",
+      "type": "keyword",
+      "name": "accounts"
+    },
+    {
+      "id": "keyword:add",
+      "type": "keyword",
+      "name": "add"
+    },
+    {
+      "id": "keyword:goaded",
+      "type": "keyword",
+      "name": "goaded"
+    },
+    {
+      "id": "keyword:like",
+      "type": "keyword",
+      "name": "like"
+    },
+    {
+      "id": "keyword:more",
+      "type": "keyword",
+      "name": "more"
+    },
+    {
+      "id": "review:17",
+      "type": "review",
+      "name": "I love Spotify so much it's such a good app and you can talk to people watch vid",
+      "text": "I love Spotify so much it's such a good app and you can talk to people watch videos make videos and listen to music thank you for making such a good app",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "keyword:it's",
+      "type": "keyword",
+      "name": "it's"
+    },
+    {
+      "id": "keyword:listen",
+      "type": "keyword",
+      "name": "listen"
+    },
+    {
+      "id": "review:18",
+      "type": "review",
+      "name": "I can’t complain about the app at the moment.  I was having weird issues for a b",
+      "text": "I can’t complain about the app at the moment.  I was having weird issues for a bit where the music would just keep pausing on me and I couldn’t find a solution.  That seems to have stopped so I suspect they patched out the bug. My only complaint is that so many artists have left Spotify now.  A few of my favorites aren’t on there, which is very disappointing.",
+      "source": "App Store",
+      "rating": 3
+    },
+    {
+      "id": "keyword:aren",
+      "type": "keyword",
+      "name": "aren"
+    },
+    {
+      "id": "keyword:bit",
+      "type": "keyword",
+      "name": "bit"
+    },
+    {
+      "id": "keyword:bug",
+      "type": "keyword",
+      "name": "bug"
+    },
+    {
+      "id": "review:19",
+      "type": "review",
+      "name": "I love this app 10/10",
+      "text": "I love this app 10/10",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "keyword:this",
+      "type": "keyword",
+      "name": "this"
+    },
+    {
+      "id": "review:20",
+      "type": "review",
+      "name": "I like  it",
+      "text": "I like  it",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "review:21",
+      "type": "review",
+      "name": "You have absolutely and undeniably raped the community of musicianship. You are ",
+      "text": "You have absolutely and undeniably raped the community of musicianship. You are a horrible company",
+      "source": "App Store",
+      "rating": 1
+    },
+    {
+      "id": "keyword:absolutely",
+      "type": "keyword",
+      "name": "absolutely"
+    },
+    {
+      "id": "keyword:community",
+      "type": "keyword",
+      "name": "community"
+    },
+    {
+      "id": "keyword:company",
+      "type": "keyword",
+      "name": "company"
+    },
+    {
+      "id": "keyword:horrible",
+      "type": "keyword",
+      "name": "horrible"
+    },
+    {
+      "id": "keyword:musicianship",
+      "type": "keyword",
+      "name": "musicianship"
+    },
+    {
+      "id": "review:22",
+      "type": "review",
+      "name": "Absolute banger while in the shower",
+      "text": "Absolute banger while in the shower",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "keyword:absolute",
+      "type": "keyword",
+      "name": "absolute"
+    },
+    {
+      "id": "keyword:banger",
+      "type": "keyword",
+      "name": "banger"
+    },
+    {
+      "id": "keyword:while",
+      "type": "keyword",
+      "name": "while"
+    },
+    {
+      "id": "review:23",
+      "type": "review",
+      "name": "I love it",
+      "text": "I love it",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "review:24",
+      "type": "review",
+      "name": "Its legit awsome js download it and see, take my word🤞🤞",
+      "text": "Its legit awsome js download it and see, take my word🤞🤞",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "keyword:awsome",
+      "type": "keyword",
+      "name": "awsome"
+    },
+    {
+      "id": "keyword:download",
+      "type": "keyword",
+      "name": "download"
+    },
+    {
+      "id": "keyword:legit",
+      "type": "keyword",
+      "name": "legit"
+    },
+    {
+      "id": "keyword:see",
+      "type": "keyword",
+      "name": "see"
+    },
+    {
+      "id": "keyword:take",
+      "type": "keyword",
+      "name": "take"
+    },
+    {
+      "id": "keyword:word",
+      "type": "keyword",
+      "name": "word"
+    },
+    {
+      "id": "review:25",
+      "type": "review",
+      "name": "The best app I used since the very beginning when I started listening to my own ",
+      "text": "The best app I used since the very beginning when I started listening to my own music n finding my favorites.",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "keyword:beginning",
+      "type": "keyword",
+      "name": "beginning"
+    },
+    {
+      "id": "keyword:favorites",
+      "type": "keyword",
+      "name": "favorites"
+    },
+    {
+      "id": "keyword:finding",
+      "type": "keyword",
+      "name": "finding"
+    },
+    {
+      "id": "keyword:listening",
+      "type": "keyword",
+      "name": "listening"
+    },
+    {
+      "id": "keyword:own",
+      "type": "keyword",
+      "name": "own"
+    },
+    {
+      "id": "review:26",
+      "type": "review",
+      "name": "I’ve been very happy to see that all of the quality of life features that I’ve b",
+      "text": "I’ve been very happy to see that all of the quality of life features that I’ve been looking for on the mobile app have come to fruition. Spotify is a social app. It tells more about a person and who they truly are than any other social media.",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "keyword:any",
+      "type": "keyword",
+      "name": "any"
+    },
+    {
+      "id": "keyword:been",
+      "type": "keyword",
+      "name": "been"
+    },
+    {
+      "id": "keyword:come",
+      "type": "keyword",
+      "name": "come"
+    },
+    {
+      "id": "review:27",
+      "type": "review",
+      "name": "I’m soo love of this song",
+      "text": "I’m soo love of this song",
+      "source": "App Store",
+      "rating": 4
+    },
+    {
+      "id": "keyword:song",
+      "type": "keyword",
+      "name": "song"
+    },
+    {
+      "id": "keyword:soo",
+      "type": "keyword",
+      "name": "soo"
+    },
+    {
+      "id": "review:28",
+      "type": "review",
+      "name": "Was",
+      "text": "Was",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "keyword:was",
+      "type": "keyword",
+      "name": "was"
+    },
+    {
+      "id": "review:29",
+      "type": "review",
+      "name": "Great app but now when you try to open your song while playing it won’t open. It",
+      "text": "Great app but now when you try to open your song while playing it won’t open. It’s stuck on the album page and won’t blow up the song and lyrics.",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "keyword:album",
+      "type": "keyword",
+      "name": "album"
+    },
+    {
+      "id": "keyword:blow",
+      "type": "keyword",
+      "name": "blow"
+    },
+    {
+      "id": "keyword:lyrics",
+      "type": "keyword",
+      "name": "lyrics"
+    },
+    {
+      "id": "keyword:now",
+      "type": "keyword",
+      "name": "now"
+    },
+    {
+      "id": "review:30",
+      "type": "review",
+      "name": "the greatest app ever",
+      "text": "the greatest app ever",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "keyword:ever",
+      "type": "keyword",
+      "name": "ever"
+    },
+    {
+      "id": "keyword:greatest",
+      "type": "keyword",
+      "name": "greatest"
+    },
+    {
+      "id": "review:31",
+      "type": "review",
+      "name": "The ADS. I FEEL LIKE EVERY 5 MINUTES, I GET 3 ADS! I'M TRYING TO CRY AND THEN IT",
+      "text": "The ADS. I FEEL LIKE EVERY 5 MINUTES, I GET 3 ADS! I'M TRYING TO CRY AND THEN IT GETS STOPPED WITH A STUPID AD! PAYWALL AFTER PAYWALL. YOUTUBE MUSIC IS BETTER.",
+      "source": "App Store",
+      "rating": 1
+    },
+    {
+      "id": "keyword:better",
+      "type": "keyword",
+      "name": "better"
+    },
+    {
+      "id": "keyword:cry",
+      "type": "keyword",
+      "name": "cry"
+    },
+    {
+      "id": "keyword:feel",
+      "type": "keyword",
+      "name": "feel"
+    },
+    {
+      "id": "review:32",
+      "type": "review",
+      "name": "Pmo Pmo give me free skips",
+      "text": "Pmo Pmo give me free skips",
+      "source": "App Store",
+      "rating": 1
+    },
+    {
+      "id": "keyword:give",
+      "type": "keyword",
+      "name": "give"
+    },
+    {
+      "id": "keyword:pmo",
+      "type": "keyword",
+      "name": "pmo"
+    },
+    {
+      "id": "keyword:skips",
+      "type": "keyword",
+      "name": "skips"
+    },
+    {
+      "id": "review:33",
+      "type": "review",
+      "name": "Oyó",
+      "text": "Oyó",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "review:34",
+      "type": "review",
+      "name": "Cashapp is so expensive nowadays especially for free the free stuff is to much a",
+      "text": "Cashapp is so expensive nowadays especially for free the free stuff is to much an not long at all",
+      "source": "App Store",
+      "rating": 1
+    },
+    {
+      "id": "keyword:cashapp",
+      "type": "keyword",
+      "name": "cashapp"
+    },
+    {
+      "id": "keyword:especially",
+      "type": "keyword",
+      "name": "especially"
+    },
+    {
+      "id": "keyword:expensive",
+      "type": "keyword",
+      "name": "expensive"
+    },
+    {
+      "id": "keyword:long",
+      "type": "keyword",
+      "name": "long"
+    },
+    {
+      "id": "keyword:much",
+      "type": "keyword",
+      "name": "much"
+    },
+    {
+      "id": "review:35",
+      "type": "review",
+      "name": "I get to play my favs!",
+      "text": "I get to play my favs!",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "keyword:favs",
+      "type": "keyword",
+      "name": "favs"
+    },
+    {
+      "id": "keyword:play",
+      "type": "keyword",
+      "name": "play"
+    },
+    {
+      "id": "review:36",
+      "type": "review",
+      "name": "I love Spotify but if you don’t have premium there’s like no point there’s ads e",
+      "text": "I love Spotify but if you don’t have premium there’s like no point there’s ads every 2 songs.",
+      "source": "App Store",
+      "rating": 4
+    },
+    {
+      "id": "keyword:point",
+      "type": "keyword",
+      "name": "point"
+    },
+    {
+      "id": "review:37",
+      "type": "review",
+      "name": "U need to pay to pick what song you listen to which is outrageous",
+      "text": "U need to pay to pick what song you listen to which is outrageous",
+      "source": "App Store",
+      "rating": 1
+    },
+    {
+      "id": "keyword:need",
+      "type": "keyword",
+      "name": "need"
+    },
+    {
+      "id": "keyword:outrageous",
+      "type": "keyword",
+      "name": "outrageous"
+    },
+    {
+      "id": "keyword:pay",
+      "type": "keyword",
+      "name": "pay"
+    },
+    {
+      "id": "keyword:pick",
+      "type": "keyword",
+      "name": "pick"
+    },
+    {
+      "id": "keyword:what",
+      "type": "keyword",
+      "name": "what"
+    },
+    {
+      "id": "keyword:which",
+      "type": "keyword",
+      "name": "which"
+    },
+    {
+      "id": "review:38",
+      "type": "review",
+      "name": "So, the past few days I’ve been listening just fine and I made a new playlist wi",
+      "text": "So, the past few days I’ve been listening just fine and I made a new playlist with a 77 songs I really like. I’ve been listening to it and I was trying to skip a song but it went to recommended songs, I’ve done so many things to try and fix this but it won’t let me just listen to my playlist. Now I’m trying to get to 200 songs in the playlist which is gonna totally mess it up because I’ll have to skip a bunch of times since I WAS happy but now it’s just an annoying app that you can hardly use if ur on a free plan. Also I found out the free plan is $12.99 so if ur able to honestly just find another app that’s cheaper and doesn’t do this if you can. I’m sure there’s lots of happy listeners but I’m not and I just want to listen to my new playlist in peace.",
+      "source": "App Store",
+      "rating": 2
+    },
+    {
+      "id": "keyword:able",
+      "type": "keyword",
+      "name": "able"
+    },
+    {
+      "id": "keyword:annoying",
+      "type": "keyword",
+      "name": "annoying"
+    },
+    {
+      "id": "keyword:another",
+      "type": "keyword",
+      "name": "another"
+    },
+    {
+      "id": "keyword:because",
+      "type": "keyword",
+      "name": "because"
+    },
+    {
+      "id": "review:39",
+      "type": "review",
+      "name": "Fantastic!!!",
+      "text": "Fantastic!!!",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "keyword:fantastic",
+      "type": "keyword",
+      "name": "fantastic"
+    },
+    {
+      "id": "review:40",
+      "type": "review",
+      "name": "The sounds are amazing. The songs are too. I love this so much. I want to keep t",
+      "text": "The sounds are amazing. The songs are too. I love this so much. I want to keep this app forever. I don’t care if I have to lose my phone anything like that? I’m keeping this in my ears forever thanks, Spotify.",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "keyword:care",
+      "type": "keyword",
+      "name": "care"
+    },
+    {
+      "id": "keyword:ears",
+      "type": "keyword",
+      "name": "ears"
+    },
+    {
+      "id": "keyword:forever",
+      "type": "keyword",
+      "name": "forever"
+    },
+    {
+      "id": "review:41",
+      "type": "review",
+      "name": "Spotify is one of the best music platforms on the world",
+      "text": "Spotify is one of the best music platforms on the world",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "keyword:one",
+      "type": "keyword",
+      "name": "one"
+    },
+    {
+      "id": "keyword:platforms",
+      "type": "keyword",
+      "name": "platforms"
+    },
+    {
+      "id": "keyword:world",
+      "type": "keyword",
+      "name": "world"
+    },
+    {
+      "id": "review:42",
+      "type": "review",
+      "name": "best place for music apple music k pandora k (not the planet tho) and lwk soundc",
+      "text": "best place for music apple music k pandora k (not the planet tho) and lwk soundcloud good sometimes but quality is buns compared to the goat Spotify and premium is amazing and not that bad for what you get in return.\n\n\n-Jonah “goat” Gaba",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "keyword:apple",
+      "type": "keyword",
+      "name": "apple"
+    },
+    {
+      "id": "keyword:bad",
+      "type": "keyword",
+      "name": "bad"
+    },
+    {
+      "id": "keyword:buns",
+      "type": "keyword",
+      "name": "buns"
+    },
+    {
+      "id": "keyword:compared",
+      "type": "keyword",
+      "name": "compared"
+    },
+    {
+      "id": "review:43",
+      "type": "review",
+      "name": "Please just give us how Spotify was a few months ago",
+      "text": "Please just give us how Spotify was a few months ago",
+      "source": "App Store",
+      "rating": 2
+    },
+    {
+      "id": "keyword:ago",
+      "type": "keyword",
+      "name": "ago"
+    },
+    {
+      "id": "keyword:few",
+      "type": "keyword",
+      "name": "few"
+    },
+    {
+      "id": "keyword:how",
+      "type": "keyword",
+      "name": "how"
+    },
+    {
+      "id": "keyword:months",
+      "type": "keyword",
+      "name": "months"
+    },
+    {
+      "id": "keyword:please",
+      "type": "keyword",
+      "name": "please"
+    },
+    {
+      "id": "review:44",
+      "type": "review",
+      "name": "I used to be able to search up an artist and just add any songs that was related",
+      "text": "I used to be able to search up an artist and just add any songs that was related to them but now, I search them up and add one and it takes me back to the search bar. I have to do it again and again. It’s really annoying. Please fix it.",
+      "source": "App Store",
+      "rating": 4
+    },
+    {
+      "id": "keyword:again",
+      "type": "keyword",
+      "name": "again"
+    },
+    {
+      "id": "keyword:artist",
+      "type": "keyword",
+      "name": "artist"
+    },
+    {
+      "id": "keyword:back",
+      "type": "keyword",
+      "name": "back"
+    },
+    {
+      "id": "review:45",
+      "type": "review",
+      "name": "Plays 5 adds after one song and the adds are longer than the song. It’s like I’m",
+      "text": "Plays 5 adds after one song and the adds are longer than the song. It’s like I’m hopping on Spotify to listen to ads instead of music. P.s. you can bypass the ads by closing Spotify and re opening. It is way faster than listening to 5 30 second ads. Trust me",
+      "source": "App Store",
+      "rating": 1
+    },
+    {
+      "id": "keyword:bypass",
+      "type": "keyword",
+      "name": "bypass"
+    },
+    {
+      "id": "keyword:closing",
+      "type": "keyword",
+      "name": "closing"
+    },
+    {
+      "id": "review:46",
+      "type": "review",
+      "name": "YOUR APP IS SO GLITCHY AND SLOW NOW, shuffling playing like songs literally play",
+      "text": "YOUR APP IS SO GLITCHY AND SLOW NOW, shuffling playing like songs literally plays the same song over and over again no matter how many times i click out and restart. you should be ashamed of just how low quality your app has become. fix these things!",
+      "source": "App Store",
+      "rating": 2
+    },
+    {
+      "id": "keyword:ashamed",
+      "type": "keyword",
+      "name": "ashamed"
+    },
+    {
+      "id": "keyword:become",
+      "type": "keyword",
+      "name": "become"
+    },
+    {
+      "id": "keyword:click",
+      "type": "keyword",
+      "name": "click"
+    },
+    {
+      "id": "keyword:fix",
+      "type": "keyword",
+      "name": "fix"
+    },
+    {
+      "id": "keyword:glitchy",
+      "type": "keyword",
+      "name": "glitchy"
+    },
+    {
+      "id": "review:47",
+      "type": "review",
+      "name": "It is really nice better than most other music platforms , but it has A LOT of a",
+      "text": "It is really nice better than most other music platforms , but it has A LOT of ads. It gets annoying sometimes. But aver all it is REALLY nice!",
+      "source": "App Store",
+      "rating": 4
+    },
+    {
+      "id": "keyword:aver",
+      "type": "keyword",
+      "name": "aver"
+    },
+    {
+      "id": "keyword:gets",
+      "type": "keyword",
+      "name": "gets"
+    },
+    {
+      "id": "keyword:has",
+      "type": "keyword",
+      "name": "has"
+    },
+    {
+      "id": "review:48",
+      "type": "review",
+      "name": "Its progressively getting worse with ai music/slop it’s all I get recommended to",
+      "text": "Its progressively getting worse with ai music/slop it’s all I get recommended to me now. Either make a way where you can completely filter it out or start tagging the artist page as ai because it’s getting ridiculous",
+      "source": "App Store",
+      "rating": 1
+    },
+    {
+      "id": "keyword:completely",
+      "type": "keyword",
+      "name": "completely"
+    },
+    {
+      "id": "keyword:either",
+      "type": "keyword",
+      "name": "either"
+    },
+    {
+      "id": "keyword:filter",
+      "type": "keyword",
+      "name": "filter"
+    },
+    {
+      "id": "review:49",
+      "type": "review",
+      "name": "It’s worth it",
+      "text": "It’s worth it",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "review:50",
+      "type": "review",
+      "name": "Very good app",
+      "text": "Very good app",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "review:51",
+      "type": "review",
+      "name": "asks me to write a review every time i open the app",
+      "text": "asks me to write a review every time i open the app",
+      "source": "App Store",
+      "rating": 1
+    },
+    {
+      "id": "review:52",
+      "type": "review",
+      "name": "best",
+      "text": "best",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "review:53",
+      "type": "review",
+      "name": "Its worth it, trust me",
+      "text": "Its worth it, trust me",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "review:54",
+      "type": "review",
+      "name": "Always have what songs I need and they are accurate no other music app can repla",
+      "text": "Always have what songs I need and they are accurate no other music app can replace you and Thankyou for always workering and never giving up❤️✌️👍😁",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "review:55",
+      "type": "review",
+      "name": "Gucci",
+      "text": "Gucci",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "review:56",
+      "type": "review",
+      "name": "I ❤️ music",
+      "text": "I ❤️ music",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "review:57",
+      "type": "review",
+      "name": "Nice for when I’m in the shower Kiab",
+      "text": "Nice for when I’m in the shower Kiab",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "review:58",
+      "type": "review",
+      "name": "$$$$$",
+      "text": "$$$$$",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "review:59",
+      "type": "review",
+      "name": "I love Spotify a lot but the damn ads ruin it for me, I know there's a subscript",
+      "text": "I love Spotify a lot but the damn ads ruin it for me, I know there's a subscription and stuff but I'm not paying for no ads and stuff. Just make it free.",
+      "source": "App Store",
+      "rating": 4
+    },
+    {
+      "id": "review:60",
+      "type": "review",
+      "name": "Yall have great songs",
+      "text": "Yall have great songs",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "review:61",
+      "type": "review",
+      "name": "Spotify has all music,gives you the remastered albums and singles when you look ",
+      "text": "Spotify has all music,gives you the remastered albums and singles when you look at a person discography so you don’t get something old and if you need too you can just search it up. They have a radio or a mix or something in that realm for everything. You can search up a song you like then put radio after it and Spotify will give you it. There’s amazing podcast, you can speed them up or slow them down. They can go from 0.1-3.5 speed. They have a mode where you can see the music video for the songs you have. They also let you customize your playlist like you can make your own cover with like and image and some special font and things of that sort. You can download songs so you can listen to them anywhere. You can have tons of songs in the platform. They have special things you can press to see top videos or songs. They also have Spotify wrapped and its statistics for your listening. You can also see every one who made the song. Overall Spotify is the best and if you complain about adds, get over it every app has it and Spotify has videos too so it has more features than any other listening platform. That’s why Spotify is the G.O.A.T.",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "review:62",
+      "type": "review",
+      "name": "Love u Spotify",
+      "text": "Love u Spotify",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "review:63",
+      "type": "review",
+      "name": "I want the artists that utilize this very large platform to actually get paid. I",
+      "text": "I want the artists that utilize this very large platform to actually get paid. I don’t want soulless AI filler beats",
+      "source": "App Store",
+      "rating": 2
+    },
+    {
+      "id": "review:64",
+      "type": "review",
+      "name": "This app is prolly my most fav I mean music cures everything like when I’m sad o",
+      "text": "This app is prolly my most fav I mean music cures everything like when I’m sad or happy or just anything in general I love Spotify",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "review:65",
+      "type": "review",
+      "name": "Y’all are like goaded and I think it would be nicer if you add more to accounts ",
+      "text": "Y’all are like goaded and I think it would be nicer if you add more to accounts and it’s not noted as a podcast and yeah",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "review:66",
+      "type": "review",
+      "name": "I love Spotify so much it's such a good app and you can talk to people watch vid",
+      "text": "I love Spotify so much it's such a good app and you can talk to people watch videos make videos and listen to music thank you for making such a good app",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "review:67",
+      "type": "review",
+      "name": "I can’t complain about the app at the moment.  I was having weird issues for a b",
+      "text": "I can’t complain about the app at the moment.  I was having weird issues for a bit where the music would just keep pausing on me and I couldn’t find a solution.  That seems to have stopped so I suspect they patched out the bug. My only complaint is that so many artists have left Spotify now.  A few of my favorites aren’t on there, which is very disappointing.",
+      "source": "App Store",
+      "rating": 3
+    },
+    {
+      "id": "review:68",
+      "type": "review",
+      "name": "I love this app 10/10",
+      "text": "I love this app 10/10",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "review:69",
+      "type": "review",
+      "name": "I like  it",
+      "text": "I like  it",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "review:70",
+      "type": "review",
+      "name": "You have absolutely and undeniably raped the community of musicianship. You are ",
+      "text": "You have absolutely and undeniably raped the community of musicianship. You are a horrible company",
+      "source": "App Store",
+      "rating": 1
+    },
+    {
+      "id": "review:71",
+      "type": "review",
+      "name": "Absolute banger while in the shower",
+      "text": "Absolute banger while in the shower",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "review:72",
+      "type": "review",
+      "name": "I love it",
+      "text": "I love it",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "review:73",
+      "type": "review",
+      "name": "Its legit awsome js download it and see, take my word🤞🤞",
+      "text": "Its legit awsome js download it and see, take my word🤞🤞",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "review:74",
+      "type": "review",
+      "name": "The best app I used since the very beginning when I started listening to my own ",
+      "text": "The best app I used since the very beginning when I started listening to my own music n finding my favorites.",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "review:75",
+      "type": "review",
+      "name": "I’ve been very happy to see that all of the quality of life features that I’ve b",
+      "text": "I’ve been very happy to see that all of the quality of life features that I’ve been looking for on the mobile app have come to fruition. Spotify is a social app. It tells more about a person and who they truly are than any other social media.",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "review:76",
+      "type": "review",
+      "name": "I’m soo love of this song",
+      "text": "I’m soo love of this song",
+      "source": "App Store",
+      "rating": 4
+    },
+    {
+      "id": "review:77",
+      "type": "review",
+      "name": "Was",
+      "text": "Was",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "review:78",
+      "type": "review",
+      "name": "Great app but now when you try to open your song while playing it won’t open. It",
+      "text": "Great app but now when you try to open your song while playing it won’t open. It’s stuck on the album page and won’t blow up the song and lyrics.",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "review:79",
+      "type": "review",
+      "name": "the greatest app ever",
+      "text": "the greatest app ever",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "review:80",
+      "type": "review",
+      "name": "The ADS. I FEEL LIKE EVERY 5 MINUTES, I GET 3 ADS! I'M TRYING TO CRY AND THEN IT",
+      "text": "The ADS. I FEEL LIKE EVERY 5 MINUTES, I GET 3 ADS! I'M TRYING TO CRY AND THEN IT GETS STOPPED WITH A STUPID AD! PAYWALL AFTER PAYWALL. YOUTUBE MUSIC IS BETTER.",
+      "source": "App Store",
+      "rating": 1
+    },
+    {
+      "id": "review:81",
+      "type": "review",
+      "name": "Pmo Pmo give me free skips",
+      "text": "Pmo Pmo give me free skips",
+      "source": "App Store",
+      "rating": 1
+    },
+    {
+      "id": "review:82",
+      "type": "review",
+      "name": "Oyó",
+      "text": "Oyó",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "review:83",
+      "type": "review",
+      "name": "Cashapp is so expensive nowadays especially for free the free stuff is to much a",
+      "text": "Cashapp is so expensive nowadays especially for free the free stuff is to much an not long at all",
+      "source": "App Store",
+      "rating": 1
+    },
+    {
+      "id": "review:84",
+      "type": "review",
+      "name": "I get to play my favs!",
+      "text": "I get to play my favs!",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "review:85",
+      "type": "review",
+      "name": "I love Spotify but if you don’t have premium there’s like no point there’s ads e",
+      "text": "I love Spotify but if you don’t have premium there’s like no point there’s ads every 2 songs.",
+      "source": "App Store",
+      "rating": 4
+    },
+    {
+      "id": "review:86",
+      "type": "review",
+      "name": "U need to pay to pick what song you listen to which is outrageous",
+      "text": "U need to pay to pick what song you listen to which is outrageous",
+      "source": "App Store",
+      "rating": 1
+    },
+    {
+      "id": "review:87",
+      "type": "review",
+      "name": "So, the past few days I’ve been listening just fine and I made a new playlist wi",
+      "text": "So, the past few days I’ve been listening just fine and I made a new playlist with a 77 songs I really like. I’ve been listening to it and I was trying to skip a song but it went to recommended songs, I’ve done so many things to try and fix this but it won’t let me just listen to my playlist. Now I’m trying to get to 200 songs in the playlist which is gonna totally mess it up because I’ll have to skip a bunch of times since I WAS happy but now it’s just an annoying app that you can hardly use if ur on a free plan. Also I found out the free plan is $12.99 so if ur able to honestly just find another app that’s cheaper and doesn’t do this if you can. I’m sure there’s lots of happy listeners but I’m not and I just want to listen to my new playlist in peace.",
+      "source": "App Store",
+      "rating": 2
+    },
+    {
+      "id": "review:88",
+      "type": "review",
+      "name": "Fantastic!!!",
+      "text": "Fantastic!!!",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "review:89",
+      "type": "review",
+      "name": "The sounds are amazing. The songs are too. I love this so much. I want to keep t",
+      "text": "The sounds are amazing. The songs are too. I love this so much. I want to keep this app forever. I don’t care if I have to lose my phone anything like that? I’m keeping this in my ears forever thanks, Spotify.",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "review:90",
+      "type": "review",
+      "name": "Spotify is one of the best music platforms on the world",
+      "text": "Spotify is one of the best music platforms on the world",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "review:91",
+      "type": "review",
+      "name": "best place for music apple music k pandora k (not the planet tho) and lwk soundc",
+      "text": "best place for music apple music k pandora k (not the planet tho) and lwk soundcloud good sometimes but quality is buns compared to the goat Spotify and premium is amazing and not that bad for what you get in return.\n\n\n-Jonah “goat” Gaba",
+      "source": "App Store",
+      "rating": 5
+    },
+    {
+      "id": "review:92",
+      "type": "review",
+      "name": "Please just give us how Spotify was a few months ago",
+      "text": "Please just give us how Spotify was a few months ago",
+      "source": "App Store",
+      "rating": 2
+    },
+    {
+      "id": "review:93",
+      "type": "review",
+      "name": "I used to be able to search up an artist and just add any songs that was related",
+      "text": "I used to be able to search up an artist and just add any songs that was related to them but now, I search them up and add one and it takes me back to the search bar. I have to do it again and again. It’s really annoying. Please fix it.",
+      "source": "App Store",
+      "rating": 4
+    },
+    {
+      "id": "review:94",
+      "type": "review",
+      "name": "Plays 5 adds after one song and the adds are longer than the song. It’s like I’m",
+      "text": "Plays 5 adds after one song and the adds are longer than the song. It’s like I’m hopping on Spotify to listen to ads instead of music. P.s. you can bypass the ads by closing Spotify and re opening. It is way faster than listening to 5 30 second ads. Trust me",
+      "source": "App Store",
+      "rating": 1
+    },
+    {
+      "id": "review:95",
+      "type": "review",
+      "name": "YOUR APP IS SO GLITCHY AND SLOW NOW, shuffling playing like songs literally play",
+      "text": "YOUR APP IS SO GLITCHY AND SLOW NOW, shuffling playing like songs literally plays the same song over and over again no matter how many times i click out and restart. you should be ashamed of just how low quality your app has become. fix these things!",
+      "source": "App Store",
+      "rating": 2
+    },
+    {
+      "id": "review:96",
+      "type": "review",
+      "name": "It is really nice better than most other music platforms , but it has A LOT of a",
+      "text": "It is really nice better than most other music platforms , but it has A LOT of ads. It gets annoying sometimes. But aver all it is REALLY nice!",
+      "source": "App Store",
+      "rating": 4
+    },
+    {
+      "id": "review:97",
+      "type": "review",
+      "name": "Its progressively getting worse with ai music/slop it’s all I get recommended to",
+      "text": "Its progressively getting worse with ai music/slop it’s all I get recommended to me now. Either make a way where you can completely filter it out or start tagging the artist page as ai because it’s getting ridiculous",
+      "source": "App Store",
+      "rating": 1
+    },
+    {
+      "id": "review:98",
+      "type": "review",
+      "name": "It’s worth it",
+      "text": "It’s worth it",
+      "source": "App Store",
+      "rating": 5
+    }
+  ],
+  "edges": [
+    {
+      "source": "review:1",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:1",
+      "target": "keyword:app",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:1",
+      "target": "keyword:good",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:1",
+      "target": "keyword:very",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:2",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:2",
+      "target": "keyword:app",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:2",
+      "target": "keyword:asks",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:2",
+      "target": "keyword:every",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:2",
+      "target": "keyword:open",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:2",
+      "target": "keyword:review",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:2",
+      "target": "keyword:the",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:2",
+      "target": "keyword:time",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:2",
+      "target": "keyword:write",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:3",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:3",
+      "target": "keyword:best",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:4",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:4",
+      "target": "keyword:its",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:4",
+      "target": "keyword:trust",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:4",
+      "target": "keyword:worth",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:5",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:5",
+      "target": "keyword:accurate",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:5",
+      "target": "keyword:always",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:5",
+      "target": "keyword:and",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:5",
+      "target": "keyword:app",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:5",
+      "target": "keyword:are",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:5",
+      "target": "keyword:can",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:5",
+      "target": "keyword:for",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:5",
+      "target": "keyword:giving",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:6",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:6",
+      "target": "keyword:gucci",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:7",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:7",
+      "target": "keyword:music",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:8",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:8",
+      "target": "keyword:for",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:8",
+      "target": "keyword:kiab",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:8",
+      "target": "keyword:nice",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:8",
+      "target": "keyword:shower",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:8",
+      "target": "keyword:the",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:8",
+      "target": "keyword:when",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:9",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:10",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:10",
+      "target": "keyword:ads",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:10",
+      "target": "keyword:and",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:10",
+      "target": "keyword:but",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:10",
+      "target": "keyword:damn",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:10",
+      "target": "keyword:for",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:10",
+      "target": "keyword:free",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:10",
+      "target": "keyword:i'm",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:10",
+      "target": "keyword:just",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:11",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:11",
+      "target": "keyword:great",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:11",
+      "target": "keyword:have",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:11",
+      "target": "keyword:songs",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:11",
+      "target": "keyword:yall",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:12",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:12",
+      "target": "keyword:about",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:12",
+      "target": "keyword:adds",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:12",
+      "target": "keyword:after",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:12",
+      "target": "keyword:albums",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:12",
+      "target": "keyword:all",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:12",
+      "target": "keyword:also",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:12",
+      "target": "keyword:amazing",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:12",
+      "target": "keyword:and",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:13",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:13",
+      "target": "keyword:love",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:13",
+      "target": "keyword:spotify",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:14",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:14",
+      "target": "keyword:actually",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:14",
+      "target": "keyword:artists",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:14",
+      "target": "keyword:beats",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:14",
+      "target": "keyword:don",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:14",
+      "target": "keyword:filler",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:14",
+      "target": "keyword:get",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:14",
+      "target": "keyword:large",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:14",
+      "target": "keyword:paid",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:15",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:15",
+      "target": "keyword:anything",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:15",
+      "target": "keyword:app",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:15",
+      "target": "keyword:cures",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:15",
+      "target": "keyword:everything",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:15",
+      "target": "keyword:fav",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:15",
+      "target": "keyword:general",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:15",
+      "target": "keyword:happy",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:15",
+      "target": "keyword:just",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:16",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:16",
+      "target": "keyword:accounts",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:16",
+      "target": "keyword:add",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:16",
+      "target": "keyword:all",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:16",
+      "target": "keyword:and",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:16",
+      "target": "keyword:are",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:16",
+      "target": "keyword:goaded",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:16",
+      "target": "keyword:like",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:16",
+      "target": "keyword:more",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:17",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:17",
+      "target": "keyword:and",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:17",
+      "target": "keyword:app",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:17",
+      "target": "keyword:can",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:17",
+      "target": "keyword:for",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:17",
+      "target": "keyword:good",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:17",
+      "target": "keyword:it's",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:17",
+      "target": "keyword:listen",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:17",
+      "target": "keyword:love",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:18",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:18",
+      "target": "keyword:about",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:18",
+      "target": "keyword:and",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:18",
+      "target": "keyword:app",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:18",
+      "target": "keyword:aren",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:18",
+      "target": "keyword:artists",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:18",
+      "target": "keyword:bit",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:18",
+      "target": "keyword:bug",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:18",
+      "target": "keyword:can",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:19",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:19",
+      "target": "keyword:app",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:19",
+      "target": "keyword:love",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:19",
+      "target": "keyword:this",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:20",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:20",
+      "target": "keyword:like",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:21",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:21",
+      "target": "keyword:absolutely",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:21",
+      "target": "keyword:and",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:21",
+      "target": "keyword:are",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:21",
+      "target": "keyword:community",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:21",
+      "target": "keyword:company",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:21",
+      "target": "keyword:have",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:21",
+      "target": "keyword:horrible",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:21",
+      "target": "keyword:musicianship",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:22",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:22",
+      "target": "keyword:absolute",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:22",
+      "target": "keyword:banger",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:22",
+      "target": "keyword:shower",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:22",
+      "target": "keyword:the",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:22",
+      "target": "keyword:while",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:23",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:23",
+      "target": "keyword:love",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:24",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:24",
+      "target": "keyword:and",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:24",
+      "target": "keyword:awsome",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:24",
+      "target": "keyword:download",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:24",
+      "target": "keyword:its",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:24",
+      "target": "keyword:legit",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:24",
+      "target": "keyword:see",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:24",
+      "target": "keyword:take",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:24",
+      "target": "keyword:word",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:25",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:25",
+      "target": "keyword:app",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:25",
+      "target": "keyword:beginning",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:25",
+      "target": "keyword:best",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:25",
+      "target": "keyword:favorites",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:25",
+      "target": "keyword:finding",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:25",
+      "target": "keyword:listening",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:25",
+      "target": "keyword:music",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:25",
+      "target": "keyword:own",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:26",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:26",
+      "target": "keyword:about",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:26",
+      "target": "keyword:all",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:26",
+      "target": "keyword:and",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:26",
+      "target": "keyword:any",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:26",
+      "target": "keyword:app",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:26",
+      "target": "keyword:are",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:26",
+      "target": "keyword:been",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:26",
+      "target": "keyword:come",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:27",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:27",
+      "target": "keyword:love",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:27",
+      "target": "keyword:song",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:27",
+      "target": "keyword:soo",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:27",
+      "target": "keyword:this",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:28",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:28",
+      "target": "keyword:was",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:29",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:29",
+      "target": "keyword:album",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:29",
+      "target": "keyword:and",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:29",
+      "target": "keyword:app",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:29",
+      "target": "keyword:blow",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:29",
+      "target": "keyword:but",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:29",
+      "target": "keyword:great",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:29",
+      "target": "keyword:lyrics",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:29",
+      "target": "keyword:now",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:30",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:30",
+      "target": "keyword:app",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:30",
+      "target": "keyword:ever",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:30",
+      "target": "keyword:greatest",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:30",
+      "target": "keyword:the",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:31",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:31",
+      "target": "keyword:ads",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:31",
+      "target": "keyword:after",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:31",
+      "target": "keyword:and",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:31",
+      "target": "keyword:better",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:31",
+      "target": "keyword:cry",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:31",
+      "target": "keyword:every",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:31",
+      "target": "keyword:feel",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:31",
+      "target": "keyword:get",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:32",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:32",
+      "target": "keyword:free",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:32",
+      "target": "keyword:give",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:32",
+      "target": "keyword:pmo",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:32",
+      "target": "keyword:skips",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:33",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:34",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:34",
+      "target": "keyword:all",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:34",
+      "target": "keyword:cashapp",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:34",
+      "target": "keyword:especially",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:34",
+      "target": "keyword:expensive",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:34",
+      "target": "keyword:for",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:34",
+      "target": "keyword:free",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:34",
+      "target": "keyword:long",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:34",
+      "target": "keyword:much",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:35",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:35",
+      "target": "keyword:favs",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:35",
+      "target": "keyword:get",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:35",
+      "target": "keyword:play",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:36",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:36",
+      "target": "keyword:ads",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:36",
+      "target": "keyword:but",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:36",
+      "target": "keyword:don",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:36",
+      "target": "keyword:every",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:36",
+      "target": "keyword:have",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:36",
+      "target": "keyword:like",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:36",
+      "target": "keyword:love",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:36",
+      "target": "keyword:point",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:37",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:37",
+      "target": "keyword:listen",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:37",
+      "target": "keyword:need",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:37",
+      "target": "keyword:outrageous",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:37",
+      "target": "keyword:pay",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:37",
+      "target": "keyword:pick",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:37",
+      "target": "keyword:song",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:37",
+      "target": "keyword:what",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:37",
+      "target": "keyword:which",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:38",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:38",
+      "target": "keyword:able",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:38",
+      "target": "keyword:also",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:38",
+      "target": "keyword:and",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:38",
+      "target": "keyword:annoying",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:38",
+      "target": "keyword:another",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:38",
+      "target": "keyword:app",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:38",
+      "target": "keyword:because",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:38",
+      "target": "keyword:been",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:39",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:39",
+      "target": "keyword:fantastic",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:40",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:40",
+      "target": "keyword:amazing",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:40",
+      "target": "keyword:anything",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:40",
+      "target": "keyword:app",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:40",
+      "target": "keyword:are",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:40",
+      "target": "keyword:care",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:40",
+      "target": "keyword:don",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:40",
+      "target": "keyword:ears",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:40",
+      "target": "keyword:forever",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:41",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:41",
+      "target": "keyword:best",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:41",
+      "target": "keyword:music",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:41",
+      "target": "keyword:one",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:41",
+      "target": "keyword:platforms",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:41",
+      "target": "keyword:spotify",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:41",
+      "target": "keyword:the",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:41",
+      "target": "keyword:world",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:42",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:42",
+      "target": "keyword:amazing",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:42",
+      "target": "keyword:and",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:42",
+      "target": "keyword:apple",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:42",
+      "target": "keyword:bad",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:42",
+      "target": "keyword:best",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:42",
+      "target": "keyword:buns",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:42",
+      "target": "keyword:but",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:42",
+      "target": "keyword:compared",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:43",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:43",
+      "target": "keyword:ago",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:43",
+      "target": "keyword:few",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:43",
+      "target": "keyword:give",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:43",
+      "target": "keyword:how",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:43",
+      "target": "keyword:just",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:43",
+      "target": "keyword:months",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:43",
+      "target": "keyword:please",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:43",
+      "target": "keyword:spotify",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:44",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:44",
+      "target": "keyword:able",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:44",
+      "target": "keyword:add",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:44",
+      "target": "keyword:again",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:44",
+      "target": "keyword:and",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:44",
+      "target": "keyword:annoying",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:44",
+      "target": "keyword:any",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:44",
+      "target": "keyword:artist",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:44",
+      "target": "keyword:back",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:45",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:45",
+      "target": "keyword:adds",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:45",
+      "target": "keyword:ads",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:45",
+      "target": "keyword:after",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:45",
+      "target": "keyword:and",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:45",
+      "target": "keyword:are",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:45",
+      "target": "keyword:bypass",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:45",
+      "target": "keyword:can",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:45",
+      "target": "keyword:closing",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:46",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:46",
+      "target": "keyword:again",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:46",
+      "target": "keyword:and",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:46",
+      "target": "keyword:app",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:46",
+      "target": "keyword:ashamed",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:46",
+      "target": "keyword:become",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:46",
+      "target": "keyword:click",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:46",
+      "target": "keyword:fix",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:46",
+      "target": "keyword:glitchy",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:47",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:47",
+      "target": "keyword:ads",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:47",
+      "target": "keyword:all",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:47",
+      "target": "keyword:annoying",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:47",
+      "target": "keyword:aver",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:47",
+      "target": "keyword:better",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:47",
+      "target": "keyword:but",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:47",
+      "target": "keyword:gets",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:47",
+      "target": "keyword:has",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:48",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:48",
+      "target": "keyword:all",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:48",
+      "target": "keyword:artist",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:48",
+      "target": "keyword:because",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:48",
+      "target": "keyword:can",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:48",
+      "target": "keyword:completely",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:48",
+      "target": "keyword:either",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:48",
+      "target": "keyword:filter",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:48",
+      "target": "keyword:get",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:49",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:49",
+      "target": "keyword:worth",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:50",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:50",
+      "target": "keyword:app",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:50",
+      "target": "keyword:good",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:50",
+      "target": "keyword:very",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:51",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:51",
+      "target": "keyword:app",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:51",
+      "target": "keyword:asks",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:51",
+      "target": "keyword:every",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:51",
+      "target": "keyword:open",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:51",
+      "target": "keyword:review",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:51",
+      "target": "keyword:the",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:51",
+      "target": "keyword:time",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:51",
+      "target": "keyword:write",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:52",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:52",
+      "target": "keyword:best",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:53",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:53",
+      "target": "keyword:its",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:53",
+      "target": "keyword:trust",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:53",
+      "target": "keyword:worth",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:54",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:54",
+      "target": "keyword:accurate",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:54",
+      "target": "keyword:always",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:54",
+      "target": "keyword:and",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:54",
+      "target": "keyword:app",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:54",
+      "target": "keyword:are",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:54",
+      "target": "keyword:can",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:54",
+      "target": "keyword:for",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:54",
+      "target": "keyword:giving",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:55",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:55",
+      "target": "keyword:gucci",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:56",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:56",
+      "target": "keyword:music",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:57",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:57",
+      "target": "keyword:for",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:57",
+      "target": "keyword:kiab",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:57",
+      "target": "keyword:nice",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:57",
+      "target": "keyword:shower",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:57",
+      "target": "keyword:the",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:57",
+      "target": "keyword:when",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:58",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:59",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:59",
+      "target": "keyword:ads",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:59",
+      "target": "keyword:and",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:59",
+      "target": "keyword:but",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:59",
+      "target": "keyword:damn",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:59",
+      "target": "keyword:for",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:59",
+      "target": "keyword:free",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:59",
+      "target": "keyword:i'm",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:59",
+      "target": "keyword:just",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:60",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:60",
+      "target": "keyword:great",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:60",
+      "target": "keyword:have",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:60",
+      "target": "keyword:songs",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:60",
+      "target": "keyword:yall",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:61",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:61",
+      "target": "keyword:about",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:61",
+      "target": "keyword:adds",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:61",
+      "target": "keyword:after",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:61",
+      "target": "keyword:albums",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:61",
+      "target": "keyword:all",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:61",
+      "target": "keyword:also",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:61",
+      "target": "keyword:amazing",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:61",
+      "target": "keyword:and",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:62",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:62",
+      "target": "keyword:love",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:62",
+      "target": "keyword:spotify",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:63",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:63",
+      "target": "keyword:actually",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:63",
+      "target": "keyword:artists",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:63",
+      "target": "keyword:beats",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:63",
+      "target": "keyword:don",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:63",
+      "target": "keyword:filler",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:63",
+      "target": "keyword:get",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:63",
+      "target": "keyword:large",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:63",
+      "target": "keyword:paid",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:64",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:64",
+      "target": "keyword:anything",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:64",
+      "target": "keyword:app",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:64",
+      "target": "keyword:cures",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:64",
+      "target": "keyword:everything",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:64",
+      "target": "keyword:fav",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:64",
+      "target": "keyword:general",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:64",
+      "target": "keyword:happy",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:64",
+      "target": "keyword:just",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:65",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:65",
+      "target": "keyword:accounts",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:65",
+      "target": "keyword:add",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:65",
+      "target": "keyword:all",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:65",
+      "target": "keyword:and",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:65",
+      "target": "keyword:are",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:65",
+      "target": "keyword:goaded",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:65",
+      "target": "keyword:like",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:65",
+      "target": "keyword:more",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:66",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:66",
+      "target": "keyword:and",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:66",
+      "target": "keyword:app",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:66",
+      "target": "keyword:can",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:66",
+      "target": "keyword:for",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:66",
+      "target": "keyword:good",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:66",
+      "target": "keyword:it's",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:66",
+      "target": "keyword:listen",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:66",
+      "target": "keyword:love",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:67",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:67",
+      "target": "keyword:about",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:67",
+      "target": "keyword:and",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:67",
+      "target": "keyword:app",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:67",
+      "target": "keyword:aren",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:67",
+      "target": "keyword:artists",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:67",
+      "target": "keyword:bit",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:67",
+      "target": "keyword:bug",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:67",
+      "target": "keyword:can",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:68",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:68",
+      "target": "keyword:app",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:68",
+      "target": "keyword:love",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:68",
+      "target": "keyword:this",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:69",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:69",
+      "target": "keyword:like",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:70",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:70",
+      "target": "keyword:absolutely",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:70",
+      "target": "keyword:and",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:70",
+      "target": "keyword:are",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:70",
+      "target": "keyword:community",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:70",
+      "target": "keyword:company",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:70",
+      "target": "keyword:have",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:70",
+      "target": "keyword:horrible",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:70",
+      "target": "keyword:musicianship",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:71",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:71",
+      "target": "keyword:absolute",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:71",
+      "target": "keyword:banger",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:71",
+      "target": "keyword:shower",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:71",
+      "target": "keyword:the",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:71",
+      "target": "keyword:while",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:72",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:72",
+      "target": "keyword:love",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:73",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:73",
+      "target": "keyword:and",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:73",
+      "target": "keyword:awsome",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:73",
+      "target": "keyword:download",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:73",
+      "target": "keyword:its",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:73",
+      "target": "keyword:legit",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:73",
+      "target": "keyword:see",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:73",
+      "target": "keyword:take",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:73",
+      "target": "keyword:word",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:74",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:74",
+      "target": "keyword:app",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:74",
+      "target": "keyword:beginning",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:74",
+      "target": "keyword:best",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:74",
+      "target": "keyword:favorites",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:74",
+      "target": "keyword:finding",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:74",
+      "target": "keyword:listening",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:74",
+      "target": "keyword:music",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:74",
+      "target": "keyword:own",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:75",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:75",
+      "target": "keyword:about",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:75",
+      "target": "keyword:all",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:75",
+      "target": "keyword:and",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:75",
+      "target": "keyword:any",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:75",
+      "target": "keyword:app",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:75",
+      "target": "keyword:are",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:75",
+      "target": "keyword:been",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:75",
+      "target": "keyword:come",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:76",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:76",
+      "target": "keyword:love",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:76",
+      "target": "keyword:song",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:76",
+      "target": "keyword:soo",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:76",
+      "target": "keyword:this",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:77",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:77",
+      "target": "keyword:was",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:78",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:78",
+      "target": "keyword:album",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:78",
+      "target": "keyword:and",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:78",
+      "target": "keyword:app",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:78",
+      "target": "keyword:blow",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:78",
+      "target": "keyword:but",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:78",
+      "target": "keyword:great",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:78",
+      "target": "keyword:lyrics",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:78",
+      "target": "keyword:now",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:79",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:79",
+      "target": "keyword:app",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:79",
+      "target": "keyword:ever",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:79",
+      "target": "keyword:greatest",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:79",
+      "target": "keyword:the",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:80",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:80",
+      "target": "keyword:ads",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:80",
+      "target": "keyword:after",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:80",
+      "target": "keyword:and",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:80",
+      "target": "keyword:better",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:80",
+      "target": "keyword:cry",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:80",
+      "target": "keyword:every",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:80",
+      "target": "keyword:feel",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:80",
+      "target": "keyword:get",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:81",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:81",
+      "target": "keyword:free",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:81",
+      "target": "keyword:give",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:81",
+      "target": "keyword:pmo",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:81",
+      "target": "keyword:skips",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:82",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:83",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:83",
+      "target": "keyword:all",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:83",
+      "target": "keyword:cashapp",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:83",
+      "target": "keyword:especially",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:83",
+      "target": "keyword:expensive",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:83",
+      "target": "keyword:for",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:83",
+      "target": "keyword:free",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:83",
+      "target": "keyword:long",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:83",
+      "target": "keyword:much",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:84",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:84",
+      "target": "keyword:favs",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:84",
+      "target": "keyword:get",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:84",
+      "target": "keyword:play",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:85",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:85",
+      "target": "keyword:ads",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:85",
+      "target": "keyword:but",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:85",
+      "target": "keyword:don",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:85",
+      "target": "keyword:every",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:85",
+      "target": "keyword:have",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:85",
+      "target": "keyword:like",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:85",
+      "target": "keyword:love",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:85",
+      "target": "keyword:point",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:86",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:86",
+      "target": "keyword:listen",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:86",
+      "target": "keyword:need",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:86",
+      "target": "keyword:outrageous",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:86",
+      "target": "keyword:pay",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:86",
+      "target": "keyword:pick",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:86",
+      "target": "keyword:song",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:86",
+      "target": "keyword:what",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:86",
+      "target": "keyword:which",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:87",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:87",
+      "target": "keyword:able",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:87",
+      "target": "keyword:also",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:87",
+      "target": "keyword:and",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:87",
+      "target": "keyword:annoying",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:87",
+      "target": "keyword:another",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:87",
+      "target": "keyword:app",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:87",
+      "target": "keyword:because",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:87",
+      "target": "keyword:been",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:88",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:88",
+      "target": "keyword:fantastic",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:89",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:89",
+      "target": "keyword:amazing",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:89",
+      "target": "keyword:anything",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:89",
+      "target": "keyword:app",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:89",
+      "target": "keyword:are",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:89",
+      "target": "keyword:care",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:89",
+      "target": "keyword:don",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:89",
+      "target": "keyword:ears",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:89",
+      "target": "keyword:forever",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:90",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:90",
+      "target": "keyword:best",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:90",
+      "target": "keyword:music",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:90",
+      "target": "keyword:one",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:90",
+      "target": "keyword:platforms",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:90",
+      "target": "keyword:spotify",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:90",
+      "target": "keyword:the",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:90",
+      "target": "keyword:world",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:91",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:91",
+      "target": "keyword:amazing",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:91",
+      "target": "keyword:and",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:91",
+      "target": "keyword:apple",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:91",
+      "target": "keyword:bad",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:91",
+      "target": "keyword:best",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:91",
+      "target": "keyword:buns",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:91",
+      "target": "keyword:but",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:91",
+      "target": "keyword:compared",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:92",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:92",
+      "target": "keyword:ago",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:92",
+      "target": "keyword:few",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:92",
+      "target": "keyword:give",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:92",
+      "target": "keyword:how",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:92",
+      "target": "keyword:just",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:92",
+      "target": "keyword:months",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:92",
+      "target": "keyword:please",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:92",
+      "target": "keyword:spotify",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:93",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:93",
+      "target": "keyword:able",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:93",
+      "target": "keyword:add",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:93",
+      "target": "keyword:again",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:93",
+      "target": "keyword:and",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:93",
+      "target": "keyword:annoying",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:93",
+      "target": "keyword:any",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:93",
+      "target": "keyword:artist",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:93",
+      "target": "keyword:back",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:94",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:94",
+      "target": "keyword:adds",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:94",
+      "target": "keyword:ads",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:94",
+      "target": "keyword:after",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:94",
+      "target": "keyword:and",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:94",
+      "target": "keyword:are",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:94",
+      "target": "keyword:bypass",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:94",
+      "target": "keyword:can",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:94",
+      "target": "keyword:closing",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:95",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:95",
+      "target": "keyword:again",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:95",
+      "target": "keyword:and",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:95",
+      "target": "keyword:app",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:95",
+      "target": "keyword:ashamed",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:95",
+      "target": "keyword:become",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:95",
+      "target": "keyword:click",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:95",
+      "target": "keyword:fix",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:95",
+      "target": "keyword:glitchy",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:96",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:96",
+      "target": "keyword:ads",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:96",
+      "target": "keyword:all",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:96",
+      "target": "keyword:annoying",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:96",
+      "target": "keyword:aver",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:96",
+      "target": "keyword:better",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:96",
+      "target": "keyword:but",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:96",
+      "target": "keyword:gets",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:96",
+      "target": "keyword:has",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:97",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:97",
+      "target": "keyword:all",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:97",
+      "target": "keyword:artist",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:97",
+      "target": "keyword:because",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:97",
+      "target": "keyword:can",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:97",
+      "target": "keyword:completely",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:97",
+      "target": "keyword:either",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:97",
+      "target": "keyword:filter",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:97",
+      "target": "keyword:get",
+      "type": "contains_keyword"
+    },
+    {
+      "source": "review:98",
+      "target": "source:App Store",
+      "type": "mentions_source"
+    },
+    {
+      "source": "review:98",
+      "target": "keyword:worth",
+      "type": "contains_keyword"
+    }
+  ]
+}
